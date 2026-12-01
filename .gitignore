@@ -1,0 +1,13 @@
+# The workspace root also holds local footage, captured frames and build tools.
+/*
+!/.gitignore
+!/README.md
+!/*.py
+!/*.ps1
+!/MaoDesk/
+
+**/__pycache__/
+*.py[cod]
+.vs/
+*.user
+/MaoDesk/build/
